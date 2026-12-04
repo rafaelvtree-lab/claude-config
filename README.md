@@ -3,10 +3,16 @@
 Mein abgespecktes Claude-Code-Setup, abgeleitet aus [Everything Claude Code (ECC)](https://github.com/affaan-m/everything-claude-code) v2.2.3.
 Es funktioniert **lokal und in Cloud-Sessions** (claude.ai/code, App, `claude --cloud`).
 
+**Neu: auch als Plugin im claude.ai-Konto.** Das Repo ist zugleich ein Plugin-Marketplace
+(`.claude-plugin/`). In claude.ai unter Customize › Plugins › Hinzufügen › Marketplace hinzufügen
+`rafaelvtree-lab/claude-config` eintragen und das Plugin `rafael-ecc` hinzufügen. Dann sind Agents,
+Skills und der Command überall verfügbar, auch in Projects-Threads. Die Hooks sind bewusst nicht
+im Plugin, weil sie über `.claude/settings.json` der Repos laufen und sonst doppelt feuern würden.
+
 | | ECC komplett | claude-config |
 |---|---|---|
 | Agents | 71 | **14** |
-| Skills | 314 | **45** |
+| Skills | 314 | **46** |
 | Commands | 98 | **1** |
 | Hooks | 27 Node-Hooks pro Tool-Call | **3** kleine Python-Hooks |
 | Regeln | 23 Ordner | 1 kompakte `CLAUDE.md` mit klarer Zuordnung, wann welcher Agent/Skill genutzt wird |
@@ -17,9 +23,9 @@ Es funktioniert **lokal und in Cloud-Sessions** (claude.ai/code, App, `claude --
 - Code und Qualität: `planner`, `code-reviewer`, `python-reviewer`, `typescript-reviewer`, `react-reviewer`, `security-reviewer`, `tdd-guide`, `silent-failure-hunter`, `code-simplifier`, `build-error-resolver`, `database-reviewer`, `mle-reviewer`
 - Marketing: `marketing-agent`, `seo-specialist`
 
-**Skills (45):**
+**Skills (46):**
 - Python und Qualität: `python-patterns`, `python-testing`, `tdd-workflow`, `verification-loop`, `error-handling`, `search-first`, `security-review`
-- Trading und Research: `llm-trading-agent-security`, `latency-critical-systems`, `scientific-thinking-literature-review`, `market-research`, `mle-workflow`, `cost-aware-llm-pipeline`, `prompt-caching-strategy`
+- Trading und Research: `llm-trading-agent-security`, `latency-critical-systems`, `scientific-thinking-literature-review`, `market-research`, `mle-workflow`, `cost-aware-llm-pipeline`, `prompt-caching-strategy`, `x-api`
 - Web-Apps (Vibe Coding): `frontend-patterns`, `react-patterns`, `typescript-patterns`, `nextjs-turbopack`, `frontend-design-direction`, `make-interfaces-feel-better`, `design-system`, `api-design`, `backend-patterns`, `fastapi-patterns`, `postgres-patterns`, `docker-patterns`, `deployment-patterns`, `e2e-testing`, `codebase-onboarding`
 - Marketing und Business: `marketing-campaign`, `content-engine`, `article-writing`, `brand-voice`, `seo`, `competitive-platform-analysis`, `benchmark-methodology`, `competitive-report-structure`, `product-lens`, `product-capability`, `investor-materials`, `investor-outreach`
 - Daten und Reporting: `dashboard-builder`, `data-scraper-agent`, `regex-vs-llm-structured-text`, `frontend-slides`. Für Datenanalyse, SQL, Diagramme und KPI-Dashboards gibt es zusätzlich das Daten-Plugin aus deinem claude.ai-Account (`data:*`), das lokal und in der Cloud schon geladen wird.
