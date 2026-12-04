@@ -1,0 +1,12 @@
+{
+  "name": "rafael-ecc",
+  "version": "1.1.0",
+  "description": "Rafaels abgespecktes ECC-Setup: 14 Agents, 46 Skills und 1 Command fuer Python-Trading/Quant, Research, Web-Apps, Marketing und Reporting.",
+  "author": {
+    "name": "rafaelvtree-lab"
+  },
+  "repository": "https://github.com/rafaelvtree-lab/claude-config",
+  "license": "MIT",
+  "skills": ["./skills/"],
+  "commands": ["./commands/"]
+}

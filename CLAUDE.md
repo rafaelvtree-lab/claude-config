@@ -27,6 +27,7 @@ fix needs none of this; a new feature or a strategy change does.
 | Code calls an LLM API (cost, routing, caching) | `cost-aware-llm-pipeline` + `prompt-caching-strategy` skills |
 | Live data feeds, execution latency, realtime dashboards | `latency-critical-systems` skill |
 | Designing error handling | `error-handling` skill |
+| Reading/searching X (Twitter) via API, e.g. the X research bot | `x-api` skill |
 
 **Startup work: web apps, marketing, data, reporting**
 
